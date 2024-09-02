@@ -52,7 +52,8 @@ Default: `none`
 Default: `false`
 
 * `collide` <br>
-Default: `true`
+Default: `true`<br>
+If the player can collide with the block.
 
 * `alwaysViewThrough` <br>
 Default: `false`

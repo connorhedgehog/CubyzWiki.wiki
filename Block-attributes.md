@@ -59,7 +59,8 @@ If the player can collide with the block.
 Default: `false`
 
 * `viewThrough` <br>
-Default: `false`
+Default: `false`<br>
+Set this to true if your model isn't a cube, or if the texture contains transparent parts. If you don't, the game will cull adjacent faces and you'll be able to see through them. 
 
 * `hasBackFace` <br>
 Default: `false`

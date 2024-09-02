@@ -1,4 +1,4 @@
 List of attributes for blocks.
 
-* `rotation`
+* rotation
 Default: `no_rotation`

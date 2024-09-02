@@ -1,0 +1,1 @@
+This is a wiki dedicated to the creation of addons and mods for the 3D voxel game [Cubyz](https://github.com/PixelGuys/Cubyz). It's kind of documentation, kind of not. 
